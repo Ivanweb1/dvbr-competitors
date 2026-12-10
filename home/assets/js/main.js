@@ -75,8 +75,8 @@ document.querySelectorAll('[data-demo-form]').forEach((form) => {
       return;
     }
     if (status) status.textContent = 'Заявка отправлена';
-    // Демо: после отправки формы заявки — страница «Спасибо» (в WordPress — редирект после обработки формы)
-    if (form.matches('.rq-form')) setTimeout(() => { window.location.href = 'spasibo.html'; }, 400);
+    // Демо: после отправки любой формы — страница «Спасибо» (в WordPress — редирект после обработки формы)
+    setTimeout(() => { window.location.href = 'spasibo.html'; }, 350);
   });
 });
 
