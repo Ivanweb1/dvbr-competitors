@@ -31,7 +31,7 @@
 .b-calc #dvbr-customs-calculator .form-card { background: #f1f1f3; padding: clamp(20px, 2.4vw, 32px); }
 .b-calc #dvbr-customs-calculator .result-card { background: #fff; border: 1px solid #e6e5ea; padding: clamp(20px, 2.4vw, 32px); }
 .b-calc #dvbr-customs-calculator .section-head .step { border-radius: 50%; box-shadow: none; background: #101014; font-weight: 700; }
-.b-calc #dvbr-customs-calculator .section-head h2 { font-family: "Inter Tight", sans-serif; font-weight: 700; text-transform: none; letter-spacing: -.01em; font-size: clamp(1.15rem, 1.5vw, 1.4rem); margin: 0; }
+.b-calc #dvbr-customs-calculator .section-head h2, .b-calc #dvbr-customs-calculator .section-head h3 { font-family: "Inter Tight", sans-serif; font-weight: 700; text-transform: none; letter-spacing: -.01em; font-size: clamp(1.15rem, 1.5vw, 1.4rem); margin: 0; }
 .b-calc #dvbr-customs-calculator .section-head p { margin: 4px 0 0; }
 .b-calc #dvbr-customs-calculator .field-group { border-top-color: #e2e1e6; }
 .b-calc #dvbr-customs-calculator .field-group legend { font-weight: 700; }

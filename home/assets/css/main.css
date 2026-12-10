@@ -358,8 +358,9 @@ input[type="file"] { padding: 13px; }
 .ab-card--text { justify-content: space-between; }
 .ab-card--text .btn { margin-top: 22px; }
 .ab-card--photo { justify-content: space-between; padding: 14px; color: #fff; background: #0b0b0f; }
-.ab-card--photo > img { position: absolute; z-index: -1; inset: 0; width: 100%; height: 100%; object-fit: cover; transition: transform .6s ease; }
-.ab-card--photo:hover > img { transform: scale(1.04); }
+.ab-card--photo > picture { position: absolute; z-index: -1; inset: 0; }
+.ab-card--photo > img, .ab-card--photo > picture > img { position: absolute; z-index: -1; inset: 0; width: 100%; height: 100%; object-fit: cover; transition: transform .6s ease; }
+.ab-card--photo:hover > img, .ab-card--photo:hover > picture > img { transform: scale(1.04); }
 .ab-icon--white { background: rgba(255,255,255,.92); }
 .ab-glass { padding: 18px 18px 20px; border: 1px solid rgba(255,255,255,.22); border-radius: 16px; background: rgba(14,14,20,.5); backdrop-filter: blur(16px); -webkit-backdrop-filter: blur(16px); }
 .ab-glass p { color: rgba(255,255,255,.85); }

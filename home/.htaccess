@@ -1,0 +1,29 @@
+# 301-редиректы и 410 при переезде dvbr.ru со старого сайта (Mosaic) на новый (WordPress / Apache)
+# Размещать ВЫШЕ блока # BEGIN WordPress
+
+<IfModule mod_rewrite.c>
+RewriteEngine On
+
+# --- 4 новости, перенесённые в раздел «Статьи» (сохраняем slug) ---
+RewriteRule ^novosti/post/novyj-utilizacionnyj-sbor-s-2026-goda-kak-schitat-i-skolko-platit/?$ /stati/post/novyj-utilizacionnyj-sbor-s-2026-goda-kak-schitat-i-skolko-platit [R=301,L]
+RewriteRule ^novosti/post/utilsbor-dlya-mashin-iz-eaes-v-2026-shema-ekonomii-perestayet-rabotat/?$ /stati/post/utilsbor-dlya-mashin-iz-eaes-v-2026-shema-ekonomii-perestayet-rabotat [R=301,L]
+RewriteRule ^novosti/post/mapp-kraskino-otkryvaetsya-posle-rekonstrukcii-chto-izmenitsya-na-marshrute-iz-kitaya/?$ /stati/post/mapp-kraskino-otkryvaetsya-posle-rekonstrukcii-chto-izmenitsya-na-marshrute-iz-kitaya [R=301,L]
+RewriteRule ^novosti/post/mapp-pogranichnyj-otkrylsya-posle-rekonstrukcii-chto-izmenilos-dlya-perevozok-iz-kitaya/?$ /stati/post/mapp-pogranichnyj-otkrylsya-posle-rekonstrukcii-chto-izmenilos-dlya-perevozok-iz-kitaya [R=301,L]
+
+# --- 6 непереносимых новостей (пункт 3) → 301 на /stati ---
+RewriteRule ^novosti/post/import-avtomobilej-na-dalnem-vostoke-vyros-na-25-chto-proishodit-s-rynkom-v-2026-godu/?$ /stati [R=301,L]
+RewriteRule ^novosti/post/vyvoz-avtomobilej-iz-kitaya-v-2026-godu-pravilo-180-dnej-i-novye-trebovaniya-k-eksportu/?$ /stati [R=301,L]
+RewriteRule ^novosti/post/kriticheskij-porog-160-l-s-kak-novyj-utilsbor-izmenil-vybor-avto-iz-kitaya/?$ /stati [R=301,L]
+RewriteRule ^novosti/post/bolee-33-5-tysyachi-avtomobilej-oformila-ussurijskaya-tamozhnya-za-yanvar-maj-2026-goda/?$ /stati [R=301,L]
+RewriteRule ^novosti/post/izmenenie-dokumentov-na-gibridnye-avtomobili-chto-budut-ukazyvat-v-sbkts-i-otts/?$ /stati [R=301,L]
+RewriteRule ^novosti/post/kitaj-menyaet-poryadok-vydachi-eksportnyh-licenzij-na-2027-god/?$ /stati [R=301,L]
+
+# --- Раздел «Новости», старая пагинация и карта сайта ---
+RewriteRule ^novosti/?$ /stati [R=301,L]
+RewriteRule ^novosti/p/[0-9]+/?$ /stati [R=301,L]
+RewriteRule ^stati/p/[0-9]+/?$ /stati [R=301,L]
+RewriteRule ^map/?$ / [R=301,L]
+
+# --- Служебные страницы ЛК старой CMS Mosaic → 410 Gone (НЕ затрагивает /user/agreement!) ---
+RewriteRule ^user(?:/(?:register|forgot_password))?/?$ - [G,L]
+</IfModule>
